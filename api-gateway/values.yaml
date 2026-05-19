@@ -1,0 +1,21 @@
+appName: api-gateway
+namespace: my-namespace
+replicaCount: 1
+
+image:
+  repository: 824033491491.dkr.ecr.ap-south-1.amazonaws.com/api-gateway
+  tag: "9"
+
+imagePullSecrets:
+  - name: ecr-secret
+
+containerPort: 8080
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30081
+
+env:
+  - name: EUREKA_SERVER
+    value: http://service-registry:8761/eureka

@@ -9,9 +9,12 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/Seethanveshi-git/splitwise-k8s-manifests.git
+    repoURL: https://github.com/Seethanveshi-git/splitwise-k8s-manifests-helm.git
     targetRevision: main
-    path: auth-service
+    path: helm-chart
+    helm:
+      valueFiles:
+        - ../auth-service/values.yaml
 
   destination:
     server: https://kubernetes.default.svc

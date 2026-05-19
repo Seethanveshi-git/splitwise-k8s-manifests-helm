@@ -1,0 +1,23 @@
+# Default values for splitwise-service.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+appName: ""
+namespace: ""
+replicaCount: 1
+
+image:
+  repository: ""
+  tag: ""
+
+imagePullSecrets:
+  - name: ecr-secret
+
+containerPort: 8080
+
+service:
+  type: ClusterIP
+  port: 80
+  protocol: TCP
+
+env: []

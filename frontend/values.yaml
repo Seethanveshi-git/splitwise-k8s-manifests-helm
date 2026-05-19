@@ -1,0 +1,21 @@
+appName: frontend
+namespace: my-namespace
+replicaCount: 1
+
+image:
+  repository: 824033491491.dkr.ecr.ap-south-1.amazonaws.com/frontend
+  tag: "8"
+
+imagePullSecrets:
+  - name: ecr-secret
+
+containerPort: 80
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30080
+
+env:
+  - name: DT_NODE_ID
+    value: "Test-V1"

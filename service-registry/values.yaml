@@ -1,0 +1,16 @@
+appName: service-registry
+namespace: my-namespace
+replicaCount: 1
+
+image:
+  repository: 824033491491.dkr.ecr.ap-south-1.amazonaws.com/service-registry
+  tag: "9"
+
+imagePullSecrets:
+  - name: ecr-secret
+
+containerPort: 8761
+
+service:
+  type: ClusterIP
+  port: 8761
