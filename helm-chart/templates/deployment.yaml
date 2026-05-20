@@ -2,9 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: {{ .Values.deploymentName | default .Values.appName | default .Release.Name }}
-  {{- if .Values.namespace }}
-  namespace: {{ .Values.namespace }}
-  {{- end }}
+  namespace: {{ .Values.namespace | default .Values.namespace}}
   labels:
     app: {{ .Values.appName | default .Release.Name }}
 spec:

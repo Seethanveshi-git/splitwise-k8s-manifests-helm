@@ -3,7 +3,7 @@
 # Declare variables to be passed into your templates.
 
 appName: ""
-namespace: ""
+namespace: "my-namespace"
 replicaCount: 1
 
 image:
