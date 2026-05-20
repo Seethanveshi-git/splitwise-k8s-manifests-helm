@@ -1,0 +1,2 @@
+# Ignore database secrets
+postgres/db-secret.yaml
